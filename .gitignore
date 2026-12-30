@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local database (created at runtime)
+*.db
+*.sqlite3
+
+# Environment / secrets
+.env
+
+# Uploads and logs
+uploads/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
